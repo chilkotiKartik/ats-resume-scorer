@@ -7,7 +7,7 @@ from typing import Tuple, Optional, Tuple
 
 import pdfplumber
 from docx import Document
-import PyPDF2
+import pypdf
 
 from backend.utils.file_utils import(
     FileParsingError, 
@@ -77,7 +77,7 @@ def validate_file(file_data:bytes, filename:str)->Tuple[bool, str, Optional[str]
 def _extract_pdf_hyperlinks(file_data: bytes) -> str:
     urls = []
     try:
-        reader = PyPDF2.PdfReader(io.BytesIO(file_data))
+        reader = pypdf.PdfReader(io.BytesIO(file_data))
         for page in reader.pages:
             if '/Annots' not in page:
                 continue
@@ -89,7 +89,7 @@ def _extract_pdf_hyperlinks(file_data: bytes) -> str:
                     action = annot.get('/A', {})
                     uri = action.get('/URI', '')
                     if uri and isinstance(uri, (str, bytes)):
-                        # PyPDF2 may return bytes for URI values
+                        # pypdf may return bytes for URI values
                         if isinstance(uri, bytes):
                             uri = uri.decode('utf-8', errors='ignore')
                         uri = uri.strip()
@@ -125,7 +125,7 @@ def _extract_pdf_with_pdfplumber(file_data: bytes) -> str:
 
 def _extract_pdf_with_pypdf2(file_data: bytes) -> str:
     text = ''
-    pdf_reader = PyPDF2.PdfReader(io.BytesIO(file_data))
+    pdf_reader = pypdf.PdfReader(io.BytesIO(file_data))
     for page in pdf_reader.pages:
         page_text = page.extract_text()
         if page_text:
@@ -133,7 +133,7 @@ def _extract_pdf_with_pypdf2(file_data: bytes) -> str:
 
     if not text.strip():
         raise TextExtractionError(
-            'PyPDF2 extracted no text',
+            'pypdf extracted no text',
             user_message='No text could be extracted from the PDF.'
         )
 
@@ -154,13 +154,13 @@ def extract_text_from_pdf(file_data: bytes) -> str:
     )
     
         if used_fallback:
-            log_info('PDF EXTRACTION succeded using the PyPDF2 fallback', context='resume_parser')
+            log_info('PDF EXTRACTION succeded using the pypdf fallback', context='resume_parser')
         return result
         
     except Exception as e:
         log_error(e, context='extract_text_from_pdf')
         raise FileParsingError(
-            'Failed to extract text from PDF using both pdfplumber and PyPDF2. '
+            'Failed to extract text from PDF using both pdfplumber and pypdf. '
             'The PDF may be corrupted, password-protected, or contain only scanned images. '
             'Please ensure it contains selectable text.'
         ) from e

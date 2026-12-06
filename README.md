@@ -1,4 +1,14 @@
-# 📄 ATS Resume Scorer — AI-Powered Resume Analysis
+<div align="center">
+
+<img src="./assets/hero.svg" width="100%" alt="ATS Resume Scorer"/>
+
+<a href="https://github.com/chilkotikartik/ats-resume-scorer"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=800&color=00FF9C&center=true&vCenter=true&width=780&height=42&lines=ATS%20Resume%20Scorer%20%E2%80%94%20Python%20%C2%B7%20FastAPI%3BAI-powered%20resume%20scoring%2C%20job-post%20matching%2C%20and%20ranked%20fixes%3BClean%20Architecture%20%C2%B7%20Automated%20Setup%20%C2%B7%20Production%20Ready" alt="ATS Resume Scorer animated summary"/></a>
+
+<img src="https://img.shields.io/badge/Python-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="Python"/> <img src="https://img.shields.io/badge/FastAPI-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="FastAPI"/>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <p align="center">
   <strong>Analyze your resume. Match it with the right opportunity. Improve your chances.</strong>
@@ -19,9 +29,9 @@
 
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🚀 Overview
+## Overview
 
 Getting a job is not only about having the right skills — your resume also needs to communicate those skills in a way that **Applicant Tracking Systems (ATS)** can understand.
 
@@ -33,15 +43,15 @@ Instead of simply answering *"Does my resume match this job?"*, the application 
 
 > **What is missing, what can be improved, and how can I make my resume stronger for this specific role?**
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🚀 Live app
+## Live app
 
 **[ats-resume-score-ai.streamlit.app](https://ats-resume-score-ai.streamlit.app)**: no account or API key needed to try it.
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🖼️ Screenshots
+## Screenshots
 
 | Home | Report |
 |---|---|
@@ -86,11 +96,11 @@ SUPABASE_KEY = "..."          # service role, used to save history
 
 Set `[backend] url = "https://..."` only if you host the FastAPI backend separately.
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## ✨ Key Features
+## Key Features
 
-### 📑 Resume Upload & Analysis
+### Resume Upload & Analysis
 
 Upload your resume in commonly used formats:
 
@@ -100,17 +110,17 @@ Upload your resume in commonly used formats:
 
 The application processes the document and extracts relevant information for further analysis.
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-### 🎯 Job Description Matching
+### Job Description Matching
 
 Paste the job description for the position you're targeting.
 
 The system compares your resume against the requirements of the role using **semantic similarity**, allowing it to understand contextual relationships rather than relying only on exact keyword matches.
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-### 📊 ATS Compatibility Score
+### ATS Compatibility Score
 
 Get an overall ATS score representing how well your resume aligns with the target job description.
 
@@ -118,15 +128,15 @@ The analysis is broken down into multiple categories:
 
 | Category | What it evaluates |
 |---|---|
-| 📝 Formatting | Resume structure and formatting |
-| 🔑 Keywords | Relevance of important job-specific keywords |
-| 📄 Content | Quality and relevance of resume content |
-| 🛠️ Skill Validation | Alignment between candidate skills and job requirements |
-| 🤖 ATS Compatibility | Overall suitability for automated screening |
+| Formatting | Resume structure and formatting |
+| Keywords | Relevance of important job-specific keywords |
+| Content | Quality and relevance of resume content |
+| Skill Validation | Alignment between candidate skills and job requirements |
+| ATS Compatibility | Overall suitability for automated screening |
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-### 🧠 Semantic Resume Matching
+### Semantic Resume Matching
 
 The application uses **Sentence Transformers** to understand the semantic relationship between resume content and job requirements.
 
@@ -645,3 +655,11 @@ This project demonstrates practical implementation of:
 If you find this project useful, consider giving the repository a ⭐ on GitHub.
 
 **Happy job hunting! 🚀**
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E14,50:00B4FF,100:00FF9C&height=115&section=footer&text=ATS%20RESUME%20SCORER%20%C2%B7%20KARTIK%20CHILKOTI&fontSize=16&fontColor=E2E8F0&fontAlignY=70&animation=fadeIn" width="100%" alt="Footer"/>
+
+</div>
